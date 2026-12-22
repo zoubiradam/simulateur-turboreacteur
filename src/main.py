@@ -83,7 +83,11 @@ def etude_taux():
         courbes[f"{t4} K"] = points
         poussee = meilleur_taux(points, lambda r: r.poussee)
         conso = meilleur_taux(points, lambda r: -r.conso_specifique)
-        print(f"  T4 = {t4} K : poussée maximale à {poussee}, consommation minimale à {conso}")
+        if conso == points[-1][0]:
+            texte_conso = f"la consommation baisse encore à {conso} (limite de l'étude)"
+        else:
+            texte_conso = f"consommation minimale à {conso}"
+        print(f"  T4 = {t4} K : poussée maximale à {poussee}, {texte_conso}")
         enregistrer_csv(points, os.path.join(DOSSIER_RESULTATS, f"etude_{t4}K.csv"))
     print("  Tableaux enregistrés dans le dossier resultats/")
     if tracer(courbes, os.path.join(DOSSIER_RESULTATS, "etude_taux.png")):

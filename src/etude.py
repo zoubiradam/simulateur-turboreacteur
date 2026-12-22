@@ -61,7 +61,7 @@ def tracer(courbes, chemin):
         axe.set_xlabel("Taux de compression")
         axe.grid(alpha=0.3)
         axe.spines[["top", "right"]].set_visible(False)
-    gauche.legend(title="Entrée turbine", frameon=False)
+    droite.legend(title="Entrée turbine", frameon=False, loc="upper right")
     figure.tight_layout()
     os.makedirs(os.path.dirname(chemin), exist_ok=True)
     figure.savefig(chemin, dpi=200)
