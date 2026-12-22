@@ -7,7 +7,7 @@ Projet réalisé pour le TP « Utiliser GitHub » de Culture Numérique 3 (EPF, 
 ## Étapes prévues
 
 - [x] Modèle d'atmosphère standard
-- [ ] Calcul du cycle du moteur
+- [x] Calcul du cycle du moteur
 - [ ] Menu dans la console
 - [ ] Étude de l'influence du taux de compression
 - [ ] Tests et documentation
